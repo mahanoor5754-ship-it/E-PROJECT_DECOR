@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- font awesome icon  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <style>
+.container{
+    grid-template-areas:
+    "nv nv nv nv"
+    "hr hr hr hr"
+    "vds vds vds vds"
+    "img img img img"
+    "sv sv sv sv"
+    "smg smg smg smg"
+    "footer footer footer footer";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+ /* navbar */
+        #box-1{
+    grid-area: nv;
+    height: 12vh;
+    margin-bottom: 5px;
+    width: 100%;
+    background-color: rgb(75, 40, 5);
+    backdrop-filter: blur(90px);
+    
+    
+   
+    }
+
+    nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0px 0px 0px 50px;
+
+   }
+
+   .logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+   }
+
+   .icon{
+    font-size: 60px;
+    font-weight: bold;
+    transform: translateY(-6px);
+    background: linear-gradient(to right, #c0c0c0 0%, #E8E8E8 50%, #c0c0c0 100%);
+      -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    filter: drop-shadow(0px 1px 1px rgba(0,0,0,0.5));
+
+    
+    
+   
+   }
+
+  .logo h2{
+    font-size: 30px;
+    background: linear-gradient(to right,#f7b93d, #fcf6b0, #f3c666 , #fff8a5, #fabe56 );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+
+
+    
+    }
+
+   nav ul li {
+    display: inline-block;
+    padding: 3px;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin-right: 10px;
+   
+    
+   }
+
+   nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+  }
+
+   nav a{
+    text-decoration: none;
+     background: linear-gradient(to right,#f7b93d, #fcf6b0, #f3c666 , #fff8a5, #fabe56 );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+   
+   }
+
+   nav ul li:hover{
+    text-decoration: underline;
+    color: #bd8921;
+}
+
+
+/* hero section */
+#box-2{
+grid-area: hr;
+animation: heroEntry 1.5s ease-out forwards;
+}
+#box-2 img{
+      height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+}
+
+
+.content{
+    position: absolute;
+    color: white;
+    top: 52%;
+    left: 63%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(1px);
+    padding: 30px;
+ 
+   
+}
+
+
+
+
+/* videos */
+#box-3{
+    grid-area: vds;
+    background-color: #f4f3f1d7;
+}
+
+#box-3 h2{
+   text-align: center;
+   padding-top: 10px;
+   color:  rgba(87, 41, 3, 0.984);
+
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 8px;
+    padding: 10px;
+   
+
+    
+} 
+
+.card{
+    border-radius: 20px;
+    width: 100%;
+    transition: 0.4s ease-in;
+
+}
+
+.card video{
+    width: 100%;
+    height: 1fr;
+    border-radius: 20px;
+    object-fit: cover;
+
+  
+
+}
+
+.card h3{
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    
+}
+
+
+
+.card:hover{
+transform: translateY(-2px) scale(0.9);
+box-shadow: 0 8px 15px rgba(161, 75, 5, 0.854);
+
+}
+
+
+/* images */
+#box4{
+    grid-area: img;
+}
+
+
+
+
+#box-4 img{
+    width: 100%;
+    height: 1fr;
+    gap: 25px;
+}
+
+#cardsss{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px;
+    padding: 10px;
+}
+/*  
+.ct{
+    color: white;
+    top: 5%;
+    left: 3%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(1px);
+    padding: 10px;
+
+
+
+}
+
+.ct button{
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+}  */
+
+/* sale video */
+#box-5{
+    grid-area: sv;
+}
+
+
+.videoss{
+ width: 100%;
+height: 50%;
+}
+
+/* sale card */
+#box-6{
+    grid-area: smg;
+    background-color: rgb(222, 225, 224);
+}
+
+
+
+#cards1{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 7px;
+    padding: 10px;
+   
+
+    
+} 
+
+.card1{
+    background-color: rgb(252, 252, 252);
+    width: 100%;
+    transition: 0.4s ease-out;
+}
+
+.card1 img{
+    width: 100%;
+    height: 1fr;
+
+  
+
+}
+
+
+.card1:hover{
+transform: translateY(-5px) scale(1.03);
+box-shadow: 0 8px 15px rgba(0, 0, 0,0.2);
+
+}
+
+.card1 h4{
+    text-align: center;
+}
+
+.card1 p{
+text-align: center;
+    padding-left: 5px;
+}
+
+.price{
+    text-align: center;
+    color: rgb(150, 4, 4);
+    font-weight: bold;
+}
+/* .star{
+    text-align: center;
+    padding-left: 15px;
+    padding-top: 10px;
+    color: #ecb23e;
+} */
+
+/* footer */
+#box-7{
+    grid-area: footer;
+    background-color: rgb(75, 40, 5);
+    color: rgb(247, 236, 236);
+}
+
+
+.ib{
+text-align: center;
+padding-top: 8px;
+    
+}
+
+
+
+
+.ib input{
+    padding: 10px;
+    width: 20%;
+    border-radius: 8px;
+    border: 1px solid brown;
+    
+
+}
+
+button{
+    background-color: rgb(252, 114, 2);
+    color: rgb(0, 0, 0);
+    border-radius: 15px;
+    border: none;
+    padding: 10px;
+    
+}
+
+
+.information{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    padding-top: 5px;
+
+}
+
+.info h3,p{
+padding-left: 40px;
+}
+
+
+.social-footer{
+     margin-top: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.social-footer a{
+    text-decoration: none;
+    font-size: 30px;
+    color: rgb(250, 212, 180);
+    transition: 0.3s ease;
+    padding: 5px 5px;
+    background: rgb(0, 0, 0);
+    border-radius: 10px;
+ 
+}
+
+#box-7 h4{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+
+/* animation */
+@keyframes heroEntry {
+
+0% {
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+100% {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+}
+
+
+
+
+</style>
+
+
+</head>
+<body>
+    <div class="container">
+<!-- nav bar -->
+<div id="box-1">
+<nav>
+    
+ <div class="logo">
+  <span class="icon">&alpha;</span>
+  <h2>Alpha Decor</h2>
+  </div>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="shop.html">Shop</a></li>
+</ul>
+</nav>
+
+
+</div>
+
+
+<!-- hero -->
+<div id="box-2">
+<img src="hr.png" alt="img">
+</div>
+<div class="content">
+<h4>ONLINE PAKISTAN SHOPPING</h4>
+<h1>ALPHA DECORATION</h1>
+<h4>SALE UPTO 50% OFF</h4>
+
+</div>
+
+
+<!-- videos -->
+<div id="box-3">
+<h2>Watch & Buy</h2>
+
+
+<div class="cards">
+
+<a class="card">
+<video class="video" autoplay mutes loop>
+    <source src="vc.mp4" type="video/mp4">
+</video>
+</a>
+
+
+
+<a class="card">
+<video class="video" autoplay mutes loop>
+    <source src="vg.mp4" type="video/mp4">
+</video>
+</a>
+
+
+
+
+<a class="card">
+<video class="video" autoplay mutes loop>
+    <source src="d2.mp4" type="video/mp4">
+</video>
+</a>
+
+
+
+<a class="card">
+<video class="video" autoplay mutes loop>
+    <source src="vh.mp4" type="video/mp4">
+</video>
+</a>
+
+<a class="card">
+<video class="video" autoplay mutes loop>
+    <source src="vf.mp4" type="video/mp4">
+</video>
+</a>
+
+</div>
+</div>
+
+<!-- image -->
+<div id="box-4">
+<img src="hbm.png" alt="img">
+
+
+<div id="cardsss">
+    <a class="cardd">
+     <img src="hbr3.png" alt="img">
+    <h4></h4>
+    </a>
+ <!-- <div class="ct">
+    <h3>Wall ART/Wall Accents:</h3>
+    <h4>The artistic wall pieces & decorative metal designs to mirrors and statement accents.This collection transforms empty walls into elegant focal points.</h4>
+    <button>VIEW ALL</button>
+ </div> -->
+
+    <a class="cardd">
+    <img src="i5.png" alt="img">
+    <h4></h4>
+    </a>
+ 
+
+    <a class="cardd">
+    <img src="hbo.png" alt="img">
+    <h4></h4>
+    </a>
+
+    
+    <a class="cardd">
+    <img src="b1.png" alt="img">
+    <h4></h4>
+    </a>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+
+
+
+<!-- sale video -->
+<div id="box-5">
+<video class="videoss" autoplay mutes loop>
+    <source src="salev2.mp4" type="video/mp4">
+</video>
+
+
+</div>
+
+
+
+<!-- sale -->
+ <div id="box-6">
+
+<div id="cards1">
+    <a class="card1">
+    <img src="s1.png" alt="img">
+    <h4>Claligraphy wonderful look for drawing room...</h4>
+    <p><del>PKR 10,000.00</del></p>
+    <p class="price">PKR 6,000.00</p>
+    </a>
+
+
+    <a class="card1">
+    <img src="i1.png" alt="img">
+    <h4>Wall decor birds design elegent and sooftness feel for living room.</h4>
+    <p><del>PKR 12,000.00</del></p>
+    <p class="price">PKR 7,000.00</p>
+    </a>
+
+    <a class="card1">
+    <img src="sd.png" alt="img">
+    <h4>Flower wall Art Scenry it perfect for side table and sofas..</h4>
+    <p><del>PKR 15,000.00</del></p>
+    <p class="price">PKR 10,000.00</p>
+    </a>
+
+    
+    <a class="card1">
+    <img src="sf.png" alt="img">
+    <h4>Wall mirror Elegance and perfect look to wall...</h4>
+    <p><del>PKR 15,000.00</del></p>
+    <p class="price">PKR 10,000.00</p>
+    <!-- <span class="star">★★★★</span> -->
+    </a>
+   
+
+    
+    <a class="card1">
+    <img src="s.png" alt="img">
+    <h4>Hourse Scenry its a elegent simple and perfect look and buy a resonable price...</h4>
+    <p><del>PKR 12,000.00</del></p>
+    <p class="price">PKR 8,000.00</p>
+    </a>
+
+</div>
+ </div>
+
+
+
+
+
+
+<!-- footer -->
+<div id="box-7">
+
+     <div class="ib">
+    <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+   <p>Get the lastest updates on new products & upcoming sales</p>
+   
+<Form>
+
+    <label for="email"></label>
+    <input type="email" id="email" name="email" placeholder="Enter your email address">
+
+    <button>Sign Up</button>
+</Form>
+</div>
+
+
+
+<footer>
+
+<div class="information">
+<div class="info">
+<h3>INFORMATION</h3>
+<p>Store Locator</p>
+<p>Shipping Informtion</p>
+<p>Return & Exchange</p>
+<p>Payment & Security</p>
+</div>
+
+<div class="info">
+<h3>POLICIES</h3>
+<p>Shipping</p>
+<p>Terms and Condition</p>
+<p>Track your Order</p>
+</div>
+
+<div class="info">
+<h3>TOUCH IN</h3>
+<p>Phone: 021-11-003-005</p>
+<p>Email: sale@n-store.com</p>
+<p>Shop no 155 Defence Road karachi</p>
+</div>
+
+
+</div>
+</footer>
+
+
+    <div class="social-footer">
+
+<a href="" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-pinterest"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+    </div>
+
+<h4>© 2026  All Right Reserved</h4>
+</div>
+
+
+
+
+
+
+</div>
+</body>
+</html>

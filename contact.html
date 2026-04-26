@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <!-- font awesome icon  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <style>
+.container{
+    grid-template-areas:
+    "nv nv nv nv"
+    "hr hr hr hr"
+    "vds vds vds vds"
+    "img img img img"
+    "sv sv sv sv"
+    "smg smg smg smg"
+    "footer footer footer footer";
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+ /* navbar */
+        #box-1{
+    grid-area: nv;
+    height: 12vh;
+    margin-bottom: 5px;
+    width: 100%;
+    background-color: rgb(75, 40, 5);
+    backdrop-filter: blur(90px);
+    
+    
+   
+    }
+
+    nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    padding: 0px 0px 0px 50px;
+
+   }
+
+   .logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+   }
+
+   .icon{
+    font-size: 60px;
+    font-weight: bold;
+    transform: translateY(-6px);
+    background: linear-gradient(to right, #c0c0c0 0%, #E8E8E8 50%, #c0c0c0 100%);
+      -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+    filter: drop-shadow(0px 1px 1px rgba(0,0,0,0.5));
+
+    
+    
+   
+   }
+
+  .logo h2{
+    font-size: 30px;
+    background: linear-gradient(to right,#f7b93d, #fcf6b0, #f3c666 , #fff8a5, #fabe56 );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+
+
+    
+    }
+
+   nav ul li {
+    display: inline-block;
+    padding: 3px;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin-right: 10px;
+   
+    
+   }
+
+   nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+  }
+
+   nav a{
+    text-decoration: none;
+     background: linear-gradient(to right,#f7b93d, #fcf6b0, #f3c666 , #fff8a5, #fabe56 );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+   
+   }
+
+   
+   nav ul li:hover{
+    text-decoration: underline;
+    color: #bd8921;
+}
+
+    
+/* contact */
+
+#box-2{
+    grid-area: main;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px 10px 30px 10px;
+    background-color: rgb(255, 243, 230);
+
+}
+
+
+.contact{
+  
+     width: 45vw;
+    background: white;
+    border-radius: 19px;
+    box-shadow: 0 0 10px rgba(53, 51, 51, 0.1);
+    height: 500px;
+   
+}
+
+
+
+       .contact  h1{
+        color: black;
+        text-align: center;
+       font-size: 35px;
+       padding: 15px;
+
+        }
+        
+
+       .contact input{
+            height: 30px;
+            display: block;
+            padding: 7px;
+            margin-bottom: 10px;
+            width: 38vw;
+           margin-left: 30px;
+           font-size: 13px;
+          
+        }
+
+        .contact textarea{
+            width:38vw ;
+            margin-left: 32px;
+            padding: 7px;
+           font-size: 15px;
+        }
+
+.contact button{
+            width: 35vw;
+            height: 55px;
+            background-color: rgb(222, 105, 22);
+            color: white;
+            border-radius: 15px;
+            padding: 12px;
+            font-size: 18px;
+            margin-left: 60px;
+            cursor: pointer;
+            margin-top: 9px;
+           
+           
+            
+        }
+
+      .map {
+             width: 50%;
+            height: 1fr;
+        
+           
+
+        }
+
+        .map iframe{
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+        }
+
+/* footer */
+#box-3{
+    grid-area: footer;
+    background-color: rgb(75, 40, 5);
+    color: rgb(247, 236, 236);
+}
+
+
+.ib{
+text-align: center;
+padding-top: 8px;
+    
+}
+
+
+
+
+.ib input{
+    padding: 10px;
+    width: 20%;
+    border-radius: 8px;
+    border: 1px solid brown;
+    
+
+}
+
+button{
+    background-color: rgb(252, 114, 2);
+    color: rgb(0, 0, 0);
+    border-radius: 15px;
+    border: none;
+    padding: 10px;
+    
+}
+
+
+.information{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    padding-top: 5px;
+
+}
+
+.info h3,p{
+padding-left: 40px;
+}
+
+
+.social-footer{
+     margin-top: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+.social-footer a{
+    text-decoration: none;
+    font-size: 30px;
+    color: rgb(250, 212, 180);
+    transition: 0.3s ease;
+    padding: 5px 5px;
+    background: rgb(0, 0, 0);
+    border-radius: 10px;
+ 
+}
+
+#box-3 h4{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+
+
+</style>
+</head>
+<body>
+    <div class="container">
+<!-- head -->
+<div id="box-1">
+<nav>
+    
+ <div class="logo">
+  <span class="icon">&alpha;</span>
+  <h2>Alpha Decor</h2>
+  </div>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="shop.html">Shop</a></li>
+</ul>
+</nav>
+
+
+ 
+
+</div>
+<!-- main -->
+<div id="box-2">
+
+ <div class="contact">
+        <h1>Contact us</h1>
+        <Form>
+        <label for="name"></label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>  
+        
+    
+        <label for="email"></label>
+         <input type="email" id="email" name="email" placeholder="Email" required> 
+
+
+         <label for="password"></label>
+          <input type="password" id="password" name="password" placeholder="password" required> 
+
+          
+          <label for="message"></label>
+         <textarea name="message" id="message" rows="5" placeholder="your  message..." required></textarea>
+
+        <button>Send Message</button>
+
+        </Form>
+         </div>
+
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3617.9917020024177!2d67.0872638!3d24.9323526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f4eb7183b97%3A0x35709df45c0003aa!2sLuckyOne%20Mall!5e0!3m2!1sen!2s!4v1768843257942!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+
+</div>
+
+
+<!-- footer -->
+<div id="box-3">
+
+     <div class="ib">
+    <h2>SUBSCRIBE TO OUR NEWSLETTER</h2>
+   <p>Get the lastest updates on new products & upcoming sales</p>
+   
+<Form>
+
+    <label for="email"></label>
+    <input type="email" id="email" name="email" placeholder="Enter your email address">
+
+    <button>Sign Up</button>
+</Form>
+</div>
+
+
+
+<footer>
+
+<div class="information">
+<div class="info">
+<h3>INFORMATION</h3>
+<p>Store Locator</p>
+<p>Shipping Informtion</p>
+<p>Return & Exchange</p>
+<p>Payment & Security</p>
+</div>
+
+<div class="info">
+<h3>POLICIES</h3>
+<p>Shipping</p>
+<p>Terms and Condition</p>
+<p>Track your Order</p>
+</div>
+
+<div class="info">
+<h3>TOUCH IN</h3>
+<p>Phone: 021-11-003-005</p>
+<p>Email: sale@n-store.com</p>
+<p>Shop no 155 Defence Road karachi</p>
+</div>
+
+
+<div class="info">
+<h3>ABOUT US</h3>
+<p>Alpha Decor Home efficiently satisfy the customers with High Quality Stylish Products in very reasonable prices.We offer easy and free shipping all over Pakistan....</p>
+</div>
+
+</div>
+</footer>
+
+
+    <div class="social-footer">
+
+<a href="" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-pinterest"></i></a>
+<a href="" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+    </div>
+
+<h4>© 2026 Alpha Decor -- All Right Reserved</h4>
+</div>
+
+
+
+
+
+
+</body>
+</html>
